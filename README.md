@@ -1,10 +1,10 @@
-# 🎭 Carnival Visual Effects
+# Carnival Visual Effects
 
 [![HTML](https://img.shields.io/badge/Language-HTML-orange?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![JavaScript](https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-> 🌐 **<a href="https://carnivalvisualeffects.mirconegri.com" target="_blank">Visit the project website</a>**
+> **[Visit the project website](https://carnivalvisualeffects.mirconegri.com)**
 
 A standalone, audio-reactive web visualizer built with HTML5 Canvas and vanilla JavaScript, designed to drive projection screens at live events synced to music in real time.
 
@@ -170,21 +170,11 @@ No environment variables or `.env` file. All configuration is in each file's scr
 
 ## Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes with a clear message
-4. Open a Pull Request
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
 
 The rotation-timing bug in the extended version is a known good first issue. New pattern contributions are also welcome — each pattern is a self-contained method in the `Visualiser` class. Open an [Issue](https://github.com/mirconegri/CarnivalVisualEffects/issues) to discuss before implementing.
 
-### Author
-
-**Mirco Negri** — Computer Science @ UniTrento
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-00599C?style=for-the-badge&logo=globe&logoColor=white)](https://mirconegri.github.io/Portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirconegri)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mirco-negri-263810225)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mirconegri06@gmail.com)
+Maintained by **Mirco Negri** — Computer Science @ UniTrento.
 
 ## License
 
